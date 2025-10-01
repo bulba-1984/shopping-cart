@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panier d'achat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🛒 Mon Panier</h1>
+
+  <div class="cart">
+    <div class="cart-item">
+      <span class="item-name">Article 1</span>
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+      <span class="price" data-price="50">50 €</span>
+      <button class="delete">🗑</button>
+      <button class="like">♡</button>
+    </div>
+
+    <div class="cart-item">
+      <span class="item-name">Article 2</span>
+      <button class="decrease">-</button>
+      <span class="quantity">2</span>
+      <button class="increase">+</button>
+      <span class="price" data-price="30">60 €</span>
+      <button class="delete">🗑</button>
+      <button class="like">♡</button>
+    </div>
+  </div>
+
+  <h2>Total : <span id="total">0</span> €</h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
